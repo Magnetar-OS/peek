@@ -6,6 +6,12 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- Built with Rust 1.100.1, now the minimum supported version (was 1.100.0).
+- 7z and xz archives open with sevenz-rust2 0.27 and lzma-rust2 0.26;
+  peek-engine 3.0.4 carries the move.
+
 ## [2.5.1] - 2026-11-20
 
 ### Changed

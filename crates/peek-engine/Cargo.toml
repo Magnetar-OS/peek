@@ -1,6 +1,6 @@
 [package]
 name = "peek-engine"
-version = "3.0.3"
+version = "3.0.4"
 edition.workspace = true
 rust-version.workspace = true
 repository.workspace = true
@@ -83,11 +83,11 @@ flate2 = "1"
 bzip2 = "0.6"
 # xz through the pure-Rust decoder sevenz-rust2 already pulls in, rather than
 # a C build of liblzma for one decoder.
-lzma-rust2 = { version = "0.25", default-features = false, features = ["std", "xz"] }
+lzma-rust2 = { version = "0.26", default-features = false, features = ["std", "xz"] }
 zstd = "0.14"
 # Only the header reader: nothing here decompresses or writes a 7z, so the
 # encoder, AES, bzip2 and PPMd that the default features bring are unused.
-sevenz-rust2 = { version = "0.25", default-features = false }
+sevenz-rust2 = { version = "0.27", default-features = false }
 
 # Syntax highlighting for source files. `default-fancy` swaps oniguruma for
 # fancy-regex, keeping the build pure Rust.
@@ -129,6 +129,6 @@ zip = { version = "9", default-features = false, features = ["deflate"] }
 tar = "0.4"
 flate2 = "1"
 # The xz encoder, for a fixture only.
-lzma-rust2 = { version = "0.25", default-features = false, features = ["std", "xz", "encoder"] }
+lzma-rust2 = { version = "0.26", default-features = false, features = ["std", "xz", "encoder"] }
 # The 7z writer, for a fixture only; the library build reads headers alone.
-sevenz-rust2 = { version = "0.25", default-features = false, features = ["compress"] }
+sevenz-rust2 = { version = "0.27", default-features = false, features = ["compress"] }
