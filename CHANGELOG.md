@@ -8,6 +8,7 @@ All notable changes to this project are documented here. The format follows
 
 ### Changed
 
+- Rebuilt against the current COSMIC libraries (libcosmic `009fb9d`).
 - Built with Rust 1.100.1, now the minimum supported version (was 1.100.0).
 - 7z and xz archives open with sevenz-rust2 0.27 and lzma-rust2 0.26;
   peek-engine 3.0.4 carries the move.
