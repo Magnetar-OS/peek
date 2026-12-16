@@ -328,16 +328,21 @@ pub fn vector(path: &Path, target: u32) -> Result<Picture, Error> {
     })?;
 
     let mut options = usvg::Options::default();
-    // Text in an SVG is laid out against real fonts; without the system
-    // database every labelled diagram renders as a diagram with no labels.
-    options.fontdb_mut().load_system_fonts();
     // Relative `href`s resolve against the file's own directory, which is what
     // a browser would do and what the author expected.
     if let Some(parent) = path.parent() {
         options.resources_dir = Some(parent.to_path_buf());
     }
+    // Text in an SVG is laid out against real fonts; without the system
+    // database every labelled diagram renders as a diagram with no labels.
+    // The resolver loads it the first time text asks for a font.
+    let fonts = usvg::FontdbResolver::system();
+    let resolvers = usvg::Resolvers {
+        font: &fonts,
+        ..usvg::Resolvers::default()
+    };
 
-    let tree = usvg::Tree::from_data(&data, &options)?;
+    let tree = usvg::Tree::from_data(&data, &options, &resolvers)?;
     let size = tree.size();
 
     let (source_width, source_height) = (size.width().ceil() as u32, size.height().ceil() as u32);

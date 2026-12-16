@@ -1,6 +1,6 @@
 [package]
 name = "peek-engine"
-version = "3.0.4"
+version = "4.0.0"
 edition.workspace = true
 rust-version.workspace = true
 repository.workspace = true
@@ -55,7 +55,7 @@ image = { version = "0.25", default-features = false, features = [
 ] }
 # SVG is a document format, not a raster one, so it needs a renderer rather
 # than a decoder.
-resvg = "0.50"
+resvg = "0.51"
 
 exif = { package = "kamadak-exif", version = "0.6" }
 
@@ -73,7 +73,7 @@ gstreamer-video = { version = "0.25", optional = true }
 gstreamer-pbutils = { version = "0.25", optional = true }
 
 # Audio tags, so a music file previews as a track rather than as a blob.
-lofty = "0.25"
+lofty = "0.26"
 
 # Archive listing. Contents are enumerated, never extracted — a previewer that
 # writes to disk to show you something is doing more than you asked.
@@ -87,7 +87,7 @@ lzma-rust2 = { version = "0.26", default-features = false, features = ["std", "x
 zstd = "0.14"
 # Only the header reader: nothing here decompresses or writes a 7z, so the
 # encoder, AES, bzip2 and PPMd that the default features bring are unused.
-sevenz-rust2 = { version = "0.27", default-features = false }
+sevenz-rust2 = { version = "0.28", default-features = false }
 
 # Syntax highlighting for source files. `default-fancy` swaps oniguruma for
 # fancy-regex, keeping the build pure Rust.
@@ -131,4 +131,4 @@ flate2 = "1"
 # The xz encoder, for a fixture only.
 lzma-rust2 = { version = "0.26", default-features = false, features = ["std", "xz", "encoder"] }
 # The 7z writer, for a fixture only; the library build reads headers alone.
-sevenz-rust2 = { version = "0.27", default-features = false, features = ["compress"] }
+sevenz-rust2 = { version = "0.28", default-features = false, features = ["compress"] }
