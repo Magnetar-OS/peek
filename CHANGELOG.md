@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [2.5.3] - 2026-12-22
+
 ### Fixed
 
 - The Open button no longer sticks out of the top of the window at the
@@ -392,7 +394,8 @@ All notable changes to this project are documented here. The format follows
   decode-failure reasons moved behind the Fluent catalogue. The technical
   error text still reaches the journal and `probe`.
 
-[Unreleased]: https://github.com/Magnetar-OS/peek/compare/v2.5.2...HEAD
+[Unreleased]: https://github.com/Magnetar-OS/peek/compare/v2.5.3...HEAD
+[2.5.3]: https://github.com/Magnetar-OS/peek/compare/v2.5.2...v2.5.3
 [2.5.2]: https://github.com/Magnetar-OS/peek/compare/v2.5.1...v2.5.2
 [2.5.1]: https://github.com/Magnetar-OS/peek/compare/v2.5.0...v2.5.1
 [2.5.0]: https://github.com/Magnetar-OS/peek/compare/v2.4.0...v2.5.0
