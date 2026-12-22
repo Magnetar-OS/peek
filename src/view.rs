@@ -592,7 +592,10 @@ fn actions<'a>(frame: &Frame<'a>, alpha: f32) -> Element<'a, Message> {
                 Message::ToggleSettings,
             ))
             .push(
+                // The icon buttons' height, not `space_l`: at Spacious that is
+                // 48px, taller than the header.
                 button::text(fl!("open"))
+                    .height(Length::Fixed(32.0))
                     .on_press(Message::OpenExternally)
                     .class(cosmic::theme::Button::Suggested),
             );
