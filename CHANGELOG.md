@@ -6,11 +6,16 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- The Open button no longer sticks out of the top of the window at the
+  Spacious density.
+
 ### Changed
 
 - SVG previews render with resvg 0.51, which loads the system fonts only
   when a document has text. Audio tags are read with lofty 0.26 and 7z
-  archives with sevenz-rust2 0.28. Built on zbus 6.6. peek-engine 4.0.0
+  archives with sevenz-rust2 0.29. Built on zbus 6.8. peek-engine 4.0.0
   carries the moves: its picture error exposes the SVG parser's error, so
   the new resvg is a breaking change for the crate.
 
