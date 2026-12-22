@@ -13,6 +13,7 @@ All notable changes to this project are documented here. The format follows
 
 ### Changed
 
+- Rebuilt against the current COSMIC libraries (libcosmic `b126d48`).
 - SVG previews render with resvg 0.51, which loads the system fonts only
   when a document has text. Audio tags are read with lofty 0.26 and 7z
   archives with sevenz-rust2 0.29. Built on zbus 6.8. peek-engine 4.0.0
