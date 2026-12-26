@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [2.5.4] - 2026-12-26
+
 ### Changed
 
 - Rebuilt against the current COSMIC libraries (libcosmic `ea55b48`).
@@ -401,7 +403,8 @@ All notable changes to this project are documented here. The format follows
   decode-failure reasons moved behind the Fluent catalogue. The technical
   error text still reaches the journal and `probe`.
 
-[Unreleased]: https://github.com/Magnetar-OS/peek/compare/v2.5.3...HEAD
+[Unreleased]: https://github.com/Magnetar-OS/peek/compare/v2.5.4...HEAD
+[2.5.4]: https://github.com/Magnetar-OS/peek/compare/v2.5.3...v2.5.4
 [2.5.3]: https://github.com/Magnetar-OS/peek/compare/v2.5.2...v2.5.3
 [2.5.2]: https://github.com/Magnetar-OS/peek/compare/v2.5.1...v2.5.2
 [2.5.1]: https://github.com/Magnetar-OS/peek/compare/v2.5.0...v2.5.1

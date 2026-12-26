@@ -4688,7 +4688,7 @@ checksum = "7a28d003a040eac4d70a6c40185593e79451f27a6e870dcdfb90b53fa7b2083b"
 
 [[package]]
 name = "peek"
-version = "2.5.3"
+version = "2.5.4"
 dependencies = [
  "cosmic-launch",
  "gio",
