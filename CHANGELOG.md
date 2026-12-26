@@ -6,6 +6,12 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- Built with Rust 1.101.0, now the minimum supported version (was 1.100.1).
+- Built on zbus 6.9 and sevenz-rust2 0.30.
+- peek-engine 4.0.1 carries the new minimum Rust version and sevenz-rust2 0.30.
+
 ## [2.5.3] - 2026-12-22
 
 ### Fixed
